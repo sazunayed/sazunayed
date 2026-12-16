@@ -1,16 +1,19 @@
-## Hi there 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="ZUNAYED: AI Engineer: agentic AI, LLMs &amp; computer vision. Dhaka, Bangladesh." width="100%"></picture>
 
-<!--
-**sazunayed/sazunayed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log: building agentic AI and CV systems, training as an FDE at Ostad (today); graduated B.Sc. in CSE from Dhaka International University (Dec 2026); won 1st place at the Grameenphone Academy AI Bootcamp (2026); working as a Research Intern at Elite Research Lab AI (Jul 2026); worked as a Machine Learning Engineer Intern at FlyRank AI (Jun 2026); worked as a Support Engineer and Penetration Tester at Softghor Ltd (Nov 2024)" width="100%"></picture>
 
-Here are some ideas to get you started:
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tools I use: Python, Rust, JavaScript, PyTorch, scikit-learn, Hugging Face, OpenCV, YOLO, LangChain, CrewAI, MCP, FastAPI, Docker, PostgreSQL, MongoDB, SageMaker" width="100%"></picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 412 commits, 38 prs, 21 issues, 17 stars, 24 repos" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages by share of code: Python 61%, Jupyter Notebook 14%, JavaScript 9%, HTML 7%, Rust 5%, CSS 4%" width="49%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak: 1563 contributions in the last year, current streak 7 days, longest streak 27 days." width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-head-dark.svg"><img src="profile/cards/projects-head-light.svg" alt="Projects" width="100%"></picture>
+
+<a href="https://github.com/msazunayed/Customer-Support-Flow"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Project Customer-Support-Flow: CrewAI Flow that triages support tickets with a Groq LLM and routes each to the right team. Language Python. CrewAI, Groq, FastAPI." width="49%"></picture></a> <a href="https://github.com/msazunayed/AI-Research-Assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="Project AI-Research-Assistant: Plans queries, searches the web and streams a cited research report live to a web UI. Language Python. FastAPI, Groq, Tavily." width="49%"></picture></a>
+
+<a href="https://github.com/msazunayed/Amazon-Review-Sentiment-Analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Project Amazon-Review-Sentiment-Analyzer: BiLSTM with Bahdanau attention on 60K reviews. Macro F1 0.57 to 0.63. Language Python. PyTorch, BiLSTM, NLP." width="49%"></picture></a> <a href="https://github.com/msazunayed"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Project JaalTaka: Banknote counterfeit detector: PyTorch CNN served by FastAPI, with Grad-CAM explanations. Language Python. PyTorch, CNN, Grad-CAM." width="49%"></picture></a>
+
+<a href="https://github.com/msazunayed"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub link" width="23%"></picture></a> <a href="https://www.linkedin.com/in/shakilahmedzunayed/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn link" width="23%"></picture></a> <a href="https://sazunayed.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Portfolio link" width="23%"></picture></a> <a href="mailto:shakilahmedzunayed@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email link" width="23%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main: everything up-to-date" width="100%"></picture>
