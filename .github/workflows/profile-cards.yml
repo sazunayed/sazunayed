@@ -34,7 +34,7 @@ jobs:
       - name: Fetch GitHub data
         working-directory: profile
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: node fetch.mjs
       - name: Render cards
         working-directory: profile
