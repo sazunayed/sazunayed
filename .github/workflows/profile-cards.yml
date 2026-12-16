@@ -36,6 +36,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: node fetch.mjs
+      - name: Verify real GitHub data
+        working-directory: profile
+        run: |
+          test -f data/github.json || { echo "No data/github.json: fetch failed, stopping so sample cards are not published"; exit 1; }
+          grep -q '"sample":false' data/github.json || { echo "Data is not real GitHub data"; exit 1; }
       - name: Render cards
         working-directory: profile
         run: node render.mjs
