@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="ZUNAYED: AI Engineer: agentic AI, LLMs &amp; computer vision. Dhaka, Bangladesh." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="ZUNAYED: AI Engineer specializing in ML, NLP, LLMs &amp; Agentic AI. Dhaka, Bangladesh." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About me as a git log: building agentic AI and CV systems, training as an FDE at Ostad (today); graduated B.Sc. in CSE from Dhaka International University (Dec 2026); won 1st place at the Grameenphone Academy AI Bootcamp (2026); working as a Research Intern at Elite Research Lab AI (Jul 2026); worked as a Machine Learning Engineer Intern at FlyRank AI (Jun 2026); worked as a Support Engineer and Penetration Tester at Softghor Ltd (Nov 2024)" width="100%"></picture>
 
