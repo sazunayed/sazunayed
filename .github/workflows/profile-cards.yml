@@ -44,6 +44,9 @@ jobs:
       - name: Render cards
         working-directory: profile
         run: node render.mjs
+      - name: Optimize cards (fewer requests, smaller files)
+        working-directory: profile
+        run: node optimize.mjs
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"

@@ -5,7 +5,8 @@
   "scripts": {
     "fetch": "node fetch.mjs",
     "render": "node render.mjs",
-    "build": "node fetch.mjs && node render.mjs"
+    "optimize": "node optimize.mjs",
+    "build": "node fetch.mjs && node render.mjs && node optimize.mjs"
   },
   "engines": {
     "node": ">=22"
