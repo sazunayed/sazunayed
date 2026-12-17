@@ -201,5 +201,6 @@
     56,
     56
   ],
-  "avatarTonal": true
+  "avatarTonal": true,
+  "avatarDarkGamma": 0.7
 }
