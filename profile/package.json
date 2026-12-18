@@ -6,7 +6,8 @@
     "fetch": "node fetch.mjs",
     "render": "node render.mjs",
     "optimize": "node optimize.mjs",
-    "build": "node fetch.mjs && node render.mjs && node optimize.mjs"
+    "static": "node static.mjs",
+    "build": "node fetch.mjs && node render.mjs && node optimize.mjs && node static.mjs"
   },
   "engines": {
     "node": ">=22"

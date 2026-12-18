@@ -47,6 +47,9 @@ jobs:
       - name: Optimize cards (fewer requests, smaller files)
         working-directory: profile
         run: node optimize.mjs
+      - name: Static cards (no looping animation, no flicker)
+        working-directory: profile
+        run: node static.mjs
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
